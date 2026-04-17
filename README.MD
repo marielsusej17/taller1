@@ -1,6 +1,6 @@
 CRUD PRO - Aplicación Web con JavaScript
 📌 Descripción
-
+Mariel Susej Hernández Mangarre
 CRUD PRO es una aplicación web desarrollada con JavaScript puro y Bootstrap 5, que permite gestionar datos de usuarios utilizando localStorage.
 
 El proyecto implementa conceptos clave de JavaScript moderno como:
